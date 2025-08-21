@@ -10,3 +10,6 @@ O objetivo é aprender a usar o GitHub, criar um repositório e documentar um pr
 ## 📄 Código
 ```python
 print("Hello, World!")
+## 📚 Fonte
+Adaptado do exemplo oficial da documentação Python:  
+https://docs.python.org/3/tutorial/introduction.html
